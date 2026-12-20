@@ -12,4 +12,4 @@ Providers expose two capabilities: MarketData, and Brokerage (account data and e
 
 ## Consequences
 
-Replaces the earlier `adapter-*` crates. Each provider declares a capability record.
+Replaces the `adapter-*` crates proposed in an earlier draft of the model. Each provider declares a capability record.
